@@ -1,5 +1,5 @@
 # Development Has Become Open
-<img src='ReadmeAssets/solitary_main_screen.PNG'>  
+![Solitary](https://raw.githubusercontent.com/saketepe/Solitary/master/ReadmeAssets/solitary_main_screen.PNG)  
 
 # [Cutting Edge Release Demo](http://compileofcrap.com/Solitary/)
 
